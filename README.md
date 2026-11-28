@@ -30,6 +30,7 @@ $ go get -u github.com/dooray-go/dooray-sdk
 | | Update Channel Log | `UpdateChannelLog` | Edit a channel message |
 | | Delete Channel Log | `DeleteChannelLog` | Delete a channel message |
 | | Reply Channel Log | `ReplyChannelLog` | Reply to a channel message |
+| | Get Channel Logs | `GetChannelLogs` | Read the most recent messages of a channel or thread channel, newest first (`size` 1–1000, default 50; `HasMore` reports older messages, no paging; undocumented endpoint) |
 | | Create And Send Thread | `CreateAndSendThread` | Create a thread and send |
 | | Create Thread From Log | `CreateAndSendThreadFromLog` | Create a thread from an existing log |
 | **Project** | Get Projects | `GetProjects` | Retrieve list of projects |
