@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased — 2026-11-28
+
+Branch: `feature/messenger-channel-logs`
+
+- Added Messenger `GetChannelLogs` for the undocumented `GET /messenger/v1/channels/{channelId}/logs`, with context-aware and custom HTTP client variants. Messages decode into typed `ChannelLog` (sender, attachments, reactions), newest first, with `HasMore`.
+- Omitting `size` returns 50 and `size` above 1000 is rejected by the SDK; the endpoint has no paging.
+- Added httptest coverage for the `size` query, server default, oversize rejection, and HTTP status errors.
+
 ## Unreleased — 2026-09-19
 
 Branch: `feature/account-member-me`
