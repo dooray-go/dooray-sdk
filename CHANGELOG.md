@@ -1,19 +1,13 @@
 # Changelog
 
-## Unreleased — 2026-11-28
+## v0.10.0 — 2026-11-28
 
-Branch: `feature/messenger-channel-logs`
+Branches: `feature/messenger-channel-logs`, `feature/account-member-me`
 
 - Added Messenger `GetChannelLogs` for the undocumented `GET /messenger/v1/channels/{channelId}/logs`, with context-aware and custom HTTP client variants. Messages decode into typed `ChannelLog` (sender, attachments, reactions), newest first, with `HasMore`.
 - Omitting `size` returns 50 and `size` above 1000 is rejected by the SDK; the endpoint has no paging.
-- Added httptest coverage for the `size` query, server default, oversize rejection, and HTTP status errors.
-
-## Unreleased — 2026-09-19
-
-Branch: `feature/account-member-me`
-
 - Added Account `GetMe` support for `GET /common/v1/members/me`, including context-aware and custom HTTP client variants.
-- Added httptest coverage for authentication headers, response decoding, raw JSON retention, HTTP 401/500 responses, and malformed JSON.
+- Added httptest coverage for both APIs: `size` query, server default, oversize rejection, authentication headers, response decoding, raw JSON retention, HTTP status errors, and malformed JSON.
 - Documented all Account APIs and completed the README feature table against the implemented OpenAPI surface.
 
 ## v0.9.0 — 2026-09-17
